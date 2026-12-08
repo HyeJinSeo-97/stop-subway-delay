@@ -19,11 +19,9 @@
     "seoul_metro": ["서울역", "시청", "종각", "종로3가", "종로5가", "동대문", "동묘앞", "신설동", "제기동", "청량리"]
   },
   "sections": [
-    { "id": "gyeongwon", "name": "경원선", "ranges": [["연천", "회기"]] },
-    { "id": "underground", "name": "지하 구간", "ranges": [["청량리", "서울역"]] },
-    { "id": "gyeongbu-north", "name": "경부선(서울역–구로)", "ranges": [["남영", "구로"]] },
+    { "id": "gyeongwon", "name": "경원선", "ranges": [["연천", "서울역"]] },
+    { "id": "gyeongbu", "name": "경부선", "ranges": [["남영", "천안"], ["광명", "광명"], ["서동탄", "서동탄"]] },
     { "id": "gyeongin", "name": "경인선", "ranges": [["구일", "인천"]] },
-    { "id": "gyeongbu-south", "name": "경부선(구로–천안)", "ranges": [["가산디지털단지", "천안"], ["광명", "광명"], ["서동탄", "서동탄"]] },
     { "id": "janghang", "name": "장항선", "ranges": [["봉명", "신창"]] }
   ],
   "aliases": {
