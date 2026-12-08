@@ -30,5 +30,15 @@ src/app/
 - import는 아래 층으로만: `config·core` → `sources` → `lines` → `timetable` → `delay` → `collector` → `live` → `stations·issues`. `tests/test_layers.py`가 어기면 실패합니다.
 - 시간표·지연 계산은 I/O 없는 함수로 둬서 녹화한 응답으로 바로 테스트합니다.
 
+## 스크립트
+
+```bash
+uv run python scripts/check_api_data.py                        # 공공 API가 설계서 가정대로 주는지 확인
+caffeinate -i uv run python scripts/record_positions.py --days 3   # 1호선 위치 응답 녹화 (평일 3일)
+```
+
+- `record_positions.py`: 기본 06:30~09:30, 17:30~19:45에 20초 간격(하루 약 945회). `data/recordings/<호선>/<날짜>.jsonl.gz`에 원본 그대로 저장. 그 시간에 Mac이 켜져 있어야 하며, `caffeinate -i`는 잠자기를 막습니다(덮개를 닫으면 잠듦).
+- 두 스크립트 모두 실시간 키를 씁니다. 하루 1,000회 한도를 나눠 씁니다.
+
 - `scripts/` 시간표·노선 데이터 받기와 변환
 - `tools/replay/` 녹화한 API 응답 재생기
