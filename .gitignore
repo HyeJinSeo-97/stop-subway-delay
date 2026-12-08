@@ -1,0 +1,22 @@
+# Secrets: commit only .env.example
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Node (frontend)
+node_modules/
+dist/
+*.log
+
+# Python (backend)
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "description": "지연 단계 기준(분). 화면과 서버가 같이 읽습니다. 단계별 색은 frontend 테마(@theme)에 있습니다.",
+  "tiers": [
+    { "id": "ontime", "label": "정시", "minMinutes": 0, "maxMinutes": 1 },
+    { "id": "minor", "label": "경미", "minMinutes": 2, "maxMinutes": 4 },
+    { "id": "delay", "label": "지연", "minMinutes": 5, "maxMinutes": 9 },
+    { "id": "severe", "label": "심각", "minMinutes": 10, "maxMinutes": null, "ring": true }
+  ],
+  "unknown": { "id": "unknown", "label": "정보 없음", "reason": "시간표 매칭 실패" }
+}
