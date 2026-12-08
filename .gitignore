@@ -20,3 +20,6 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .ruff_cache/
+
+# 확인 스크립트 원본 응답
+backend/data/
