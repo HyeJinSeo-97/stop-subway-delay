@@ -1,0 +1,2588 @@
+{
+  "version": 1,
+  "line": {
+    "id": "1",
+    "name": "1호선",
+    "line_num": "01호선",
+    "realtime_name": "1호선",
+    "realtime_subway_id": "1001"
+  },
+  "generated": {
+    "on": "2026-12-09",
+    "timetable_day": "weekday",
+    "source": "서울 열린데이터광장 SearchSTNBySubwayLineInfo, SearchSTNTimeTableByIDService",
+    "by": "backend/scripts/build_line_json.py"
+  },
+  "directions": {
+    "up": "상행: 연천 쪽. 시간표 INOUT_TAG 1, 위치 API updnLine 0",
+    "down": "하행: 그 반대. 시간표 INOUT_TAG 2, 위치 API updnLine 1"
+  },
+  "operators": {
+    "korail": "코레일",
+    "seoul_metro": "서울교통공사"
+  },
+  "aliases": {
+    "서울": "서울역",
+    "지제": "평택지제",
+    "쌍용(나사렛대)": "쌍용"
+  },
+  "stations": [
+    {
+      "id": "1919",
+      "name": "연천",
+      "fr_code": "100-3",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": true,
+      "junction": false,
+      "realtime_id": "1001001003"
+    },
+    {
+      "id": "1918",
+      "name": "전곡",
+      "fr_code": "100-2",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001001002"
+    },
+    {
+      "id": "1917",
+      "name": "청산",
+      "fr_code": "100-1",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001001001"
+    },
+    {
+      "id": "1916",
+      "name": "소요산",
+      "fr_code": "100",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": true,
+      "junction": false,
+      "realtime_id": "1001000100"
+    },
+    {
+      "id": "1915",
+      "name": "동두천",
+      "fr_code": "101",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": true,
+      "junction": false,
+      "realtime_id": "1001000101"
+    },
+    {
+      "id": "1914",
+      "name": "보산",
+      "fr_code": "102",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000102"
+    },
+    {
+      "id": "1913",
+      "name": "동두천중앙",
+      "fr_code": "103",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000103"
+    },
+    {
+      "id": "1912",
+      "name": "지행",
+      "fr_code": "104",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000104"
+    },
+    {
+      "id": "1911",
+      "name": "덕정",
+      "fr_code": "105",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000105"
+    },
+    {
+      "id": "1910",
+      "name": "덕계",
+      "fr_code": "106",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000106"
+    },
+    {
+      "id": "1909",
+      "name": "양주",
+      "fr_code": "107",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": true,
+      "junction": false,
+      "realtime_id": "1001000107"
+    },
+    {
+      "id": "1908",
+      "name": "녹양",
+      "fr_code": "108",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000108"
+    },
+    {
+      "id": "1907",
+      "name": "가능",
+      "fr_code": "109",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000109"
+    },
+    {
+      "id": "1906",
+      "name": "의정부",
+      "fr_code": "110",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": true,
+      "junction": false,
+      "realtime_id": "1001000110"
+    },
+    {
+      "id": "1905",
+      "name": "회룡",
+      "fr_code": "111",
+      "operator": "korail",
+      "transfers": [
+        "의정부경전철"
+      ],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000111"
+    },
+    {
+      "id": "1904",
+      "name": "망월사",
+      "fr_code": "112",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000112"
+    },
+    {
+      "id": "1903",
+      "name": "도봉산",
+      "fr_code": "113",
+      "operator": "korail",
+      "transfers": [
+        "07호선"
+      ],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000113"
+    },
+    {
+      "id": "1902",
+      "name": "도봉",
+      "fr_code": "114",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000114"
+    },
+    {
+      "id": "1901",
+      "name": "방학",
+      "fr_code": "115",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000115"
+    },
+    {
+      "id": "1022",
+      "name": "창동",
+      "fr_code": "116",
+      "operator": "korail",
+      "transfers": [
+        "04호선"
+      ],
+      "terminal": true,
+      "junction": false,
+      "realtime_id": "1001000116"
+    },
+    {
+      "id": "1021",
+      "name": "녹천",
+      "fr_code": "117",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000117"
+    },
+    {
+      "id": "1020",
+      "name": "월계",
+      "fr_code": "118",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000118"
+    },
+    {
+      "id": "1019",
+      "name": "광운대",
+      "fr_code": "119",
+      "operator": "korail",
+      "transfers": [
+        "경춘선"
+      ],
+      "terminal": true,
+      "junction": false,
+      "realtime_id": "1001000119"
+    },
+    {
+      "id": "1018",
+      "name": "석계",
+      "fr_code": "120",
+      "operator": "korail",
+      "transfers": [
+        "06호선"
+      ],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000120"
+    },
+    {
+      "id": "1017",
+      "name": "신이문",
+      "fr_code": "121",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000121"
+    },
+    {
+      "id": "1016",
+      "name": "외대앞",
+      "fr_code": "122",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000122"
+    },
+    {
+      "id": "1015",
+      "name": "회기",
+      "fr_code": "123",
+      "operator": "korail",
+      "transfers": [
+        "경의선",
+        "경춘선"
+      ],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000123"
+    },
+    {
+      "id": "0158",
+      "name": "청량리",
+      "fr_code": "124",
+      "operator": "seoul_metro",
+      "transfers": [
+        "경의선",
+        "경춘선",
+        "수인분당선"
+      ],
+      "terminal": true,
+      "junction": false,
+      "realtime_id": "1001000124"
+    },
+    {
+      "id": "0157",
+      "name": "제기동",
+      "fr_code": "125",
+      "operator": "seoul_metro",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000125"
+    },
+    {
+      "id": "0156",
+      "name": "신설동",
+      "fr_code": "126",
+      "operator": "seoul_metro",
+      "transfers": [
+        "02호선",
+        "우이신설경전철"
+      ],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000126"
+    },
+    {
+      "id": "0159",
+      "name": "동묘앞",
+      "fr_code": "127",
+      "operator": "seoul_metro",
+      "transfers": [
+        "06호선"
+      ],
+      "terminal": true,
+      "junction": false,
+      "realtime_id": "1001000127"
+    },
+    {
+      "id": "0155",
+      "name": "동대문",
+      "fr_code": "128",
+      "operator": "seoul_metro",
+      "transfers": [
+        "04호선"
+      ],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000128"
+    },
+    {
+      "id": "0154",
+      "name": "종로5가",
+      "fr_code": "129",
+      "operator": "seoul_metro",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000129"
+    },
+    {
+      "id": "0153",
+      "name": "종로3가",
+      "fr_code": "130",
+      "operator": "seoul_metro",
+      "transfers": [
+        "03호선",
+        "05호선"
+      ],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000130"
+    },
+    {
+      "id": "0152",
+      "name": "종각",
+      "fr_code": "131",
+      "operator": "seoul_metro",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000131"
+    },
+    {
+      "id": "0151",
+      "name": "시청",
+      "fr_code": "132",
+      "operator": "seoul_metro",
+      "transfers": [
+        "02호선"
+      ],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000132"
+    },
+    {
+      "id": "0150",
+      "name": "서울역",
+      "fr_code": "133",
+      "operator": "seoul_metro",
+      "transfers": [
+        "04호선",
+        "경의선",
+        "공항철도"
+      ],
+      "terminal": true,
+      "junction": false,
+      "realtime_id": "1001000133"
+    },
+    {
+      "id": "1002",
+      "name": "남영",
+      "fr_code": "134",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000134"
+    },
+    {
+      "id": "1003",
+      "name": "용산",
+      "fr_code": "135",
+      "operator": "korail",
+      "transfers": [
+        "경의선"
+      ],
+      "terminal": true,
+      "junction": false,
+      "realtime_id": "1001000135"
+    },
+    {
+      "id": "1004",
+      "name": "노량진",
+      "fr_code": "136",
+      "operator": "korail",
+      "transfers": [
+        "09호선"
+      ],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000136"
+    },
+    {
+      "id": "1005",
+      "name": "대방",
+      "fr_code": "137",
+      "operator": "korail",
+      "transfers": [
+        "신림선"
+      ],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000137"
+    },
+    {
+      "id": "1032",
+      "name": "신길",
+      "fr_code": "138",
+      "operator": "korail",
+      "transfers": [
+        "05호선"
+      ],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000138"
+    },
+    {
+      "id": "1006",
+      "name": "영등포",
+      "fr_code": "139",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": true,
+      "junction": false,
+      "realtime_id": "1001000139"
+    },
+    {
+      "id": "1007",
+      "name": "신도림",
+      "fr_code": "140",
+      "operator": "korail",
+      "transfers": [
+        "02호선"
+      ],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000140"
+    },
+    {
+      "id": "1701",
+      "name": "구로",
+      "fr_code": "141",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": true,
+      "junction": true,
+      "realtime_id": "1001000141"
+    },
+    {
+      "id": "1702",
+      "name": "가산디지털단지",
+      "fr_code": "P142",
+      "operator": "korail",
+      "transfers": [
+        "07호선"
+      ],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080142"
+    },
+    {
+      "id": "1714",
+      "name": "독산",
+      "fr_code": "P143",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080143"
+    },
+    {
+      "id": "1703",
+      "name": "금천구청",
+      "fr_code": "P144",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": true,
+      "realtime_id": "1001080144"
+    },
+    {
+      "id": "1704",
+      "name": "석수",
+      "fr_code": "P145",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080145"
+    },
+    {
+      "id": "1705",
+      "name": "관악",
+      "fr_code": "P146",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080146"
+    },
+    {
+      "id": "1706",
+      "name": "안양",
+      "fr_code": "P147",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080147"
+    },
+    {
+      "id": "1707",
+      "name": "명학",
+      "fr_code": "P148",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080148"
+    },
+    {
+      "id": "1708",
+      "name": "금정",
+      "fr_code": "P149",
+      "operator": "korail",
+      "transfers": [
+        "04호선"
+      ],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080149"
+    },
+    {
+      "id": "1709",
+      "name": "군포",
+      "fr_code": "P150",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080150"
+    },
+    {
+      "id": "1729",
+      "name": "당정",
+      "fr_code": "P151",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080151"
+    },
+    {
+      "id": "1710",
+      "name": "의왕",
+      "fr_code": "P152",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080152"
+    },
+    {
+      "id": "1711",
+      "name": "성균관대",
+      "fr_code": "P153",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080153"
+    },
+    {
+      "id": "1712",
+      "name": "화서",
+      "fr_code": "P154",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080154"
+    },
+    {
+      "id": "1713",
+      "name": "수원",
+      "fr_code": "P155",
+      "operator": "korail",
+      "transfers": [
+        "수인분당선"
+      ],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080155"
+    },
+    {
+      "id": "1715",
+      "name": "세류",
+      "fr_code": "P156",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080156"
+    },
+    {
+      "id": "1716",
+      "name": "병점",
+      "fr_code": "P157",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": true,
+      "junction": true,
+      "realtime_id": "1001080157"
+    },
+    {
+      "id": "1717",
+      "name": "세마",
+      "fr_code": "P158",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080158"
+    },
+    {
+      "id": "1718",
+      "name": "오산대",
+      "fr_code": "P159",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080159"
+    },
+    {
+      "id": "1719",
+      "name": "오산",
+      "fr_code": "P160",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080160"
+    },
+    {
+      "id": "1720",
+      "name": "진위",
+      "fr_code": "P161",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080161"
+    },
+    {
+      "id": "1721",
+      "name": "송탄",
+      "fr_code": "P162",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080162"
+    },
+    {
+      "id": "1722",
+      "name": "서정리",
+      "fr_code": "P163",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080163"
+    },
+    {
+      "id": "1723",
+      "name": "평택지제",
+      "fr_code": "P164",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080164"
+    },
+    {
+      "id": "1724",
+      "name": "평택",
+      "fr_code": "P165",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080165"
+    },
+    {
+      "id": "1725",
+      "name": "성환",
+      "fr_code": "P166",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080166"
+    },
+    {
+      "id": "1726",
+      "name": "직산",
+      "fr_code": "P167",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080167"
+    },
+    {
+      "id": "1727",
+      "name": "두정",
+      "fr_code": "P168",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080168"
+    },
+    {
+      "id": "1728",
+      "name": "천안",
+      "fr_code": "P169",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": true,
+      "junction": false,
+      "realtime_id": "1001080169"
+    },
+    {
+      "id": "1401",
+      "name": "봉명",
+      "fr_code": "P170",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080170"
+    },
+    {
+      "id": "1402",
+      "name": "쌍용",
+      "fr_code": "P171",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080171"
+    },
+    {
+      "id": "1403",
+      "name": "아산",
+      "fr_code": "P172",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080172"
+    },
+    {
+      "id": "1404",
+      "name": "탕정",
+      "fr_code": "P173",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080173"
+    },
+    {
+      "id": "1405",
+      "name": "배방",
+      "fr_code": "P174",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080174"
+    },
+    {
+      "id": "1407",
+      "name": "온양온천",
+      "fr_code": "P176",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001080175"
+    },
+    {
+      "id": "1408",
+      "name": "신창",
+      "fr_code": "P177",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": true,
+      "junction": false,
+      "realtime_id": "1001080176"
+    },
+    {
+      "id": "1750",
+      "name": "광명",
+      "fr_code": "P144-1",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": true,
+      "junction": false,
+      "realtime_id": "1001075410"
+    },
+    {
+      "id": "1749",
+      "name": "서동탄",
+      "fr_code": "P157-1",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": true,
+      "junction": false,
+      "realtime_id": "1001801571"
+    },
+    {
+      "id": "1813",
+      "name": "구일",
+      "fr_code": "142",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000142"
+    },
+    {
+      "id": "1801",
+      "name": "개봉",
+      "fr_code": "143",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000143"
+    },
+    {
+      "id": "1802",
+      "name": "오류동",
+      "fr_code": "144",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000144"
+    },
+    {
+      "id": "1821",
+      "name": "온수",
+      "fr_code": "145",
+      "operator": "korail",
+      "transfers": [
+        "07호선"
+      ],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000145"
+    },
+    {
+      "id": "1803",
+      "name": "역곡",
+      "fr_code": "146",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000146"
+    },
+    {
+      "id": "1814",
+      "name": "소사",
+      "fr_code": "147",
+      "operator": "korail",
+      "transfers": [
+        "서해선"
+      ],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000147"
+    },
+    {
+      "id": "1804",
+      "name": "부천",
+      "fr_code": "148",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": true,
+      "junction": false,
+      "realtime_id": "1001000148"
+    },
+    {
+      "id": "1822",
+      "name": "중동",
+      "fr_code": "149",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000149"
+    },
+    {
+      "id": "1805",
+      "name": "송내",
+      "fr_code": "150",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000150"
+    },
+    {
+      "id": "1815",
+      "name": "부개",
+      "fr_code": "151",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000151"
+    },
+    {
+      "id": "1806",
+      "name": "부평",
+      "fr_code": "152",
+      "operator": "korail",
+      "transfers": [
+        "인천선"
+      ],
+      "terminal": true,
+      "junction": false,
+      "realtime_id": "1001000152"
+    },
+    {
+      "id": "1807",
+      "name": "백운",
+      "fr_code": "153",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000153"
+    },
+    {
+      "id": "1808",
+      "name": "동암",
+      "fr_code": "154",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000154"
+    },
+    {
+      "id": "1816",
+      "name": "간석",
+      "fr_code": "155",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000155"
+    },
+    {
+      "id": "1809",
+      "name": "주안",
+      "fr_code": "156",
+      "operator": "korail",
+      "transfers": [
+        "인천2호선"
+      ],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000156"
+    },
+    {
+      "id": "1823",
+      "name": "도화",
+      "fr_code": "157",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000157"
+    },
+    {
+      "id": "1810",
+      "name": "제물포",
+      "fr_code": "158",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000158"
+    },
+    {
+      "id": "1817",
+      "name": "도원",
+      "fr_code": "159",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": false,
+      "junction": false,
+      "realtime_id": "1001000159"
+    },
+    {
+      "id": "1811",
+      "name": "동인천",
+      "fr_code": "160",
+      "operator": "korail",
+      "transfers": [],
+      "terminal": true,
+      "junction": false,
+      "realtime_id": "1001000160"
+    },
+    {
+      "id": "1812",
+      "name": "인천",
+      "fr_code": "161",
+      "operator": "korail",
+      "transfers": [
+        "수인분당선"
+      ],
+      "terminal": true,
+      "junction": false,
+      "realtime_id": "1001000161"
+    }
+  ],
+  "branches": [
+    {
+      "id": "main",
+      "name": "본선",
+      "style": "main",
+      "from": null,
+      "stations": [
+        "1919",
+        "1918",
+        "1917",
+        "1916",
+        "1915",
+        "1914",
+        "1913",
+        "1912",
+        "1911",
+        "1910",
+        "1909",
+        "1908",
+        "1907",
+        "1906",
+        "1905",
+        "1904",
+        "1903",
+        "1902",
+        "1901",
+        "1022",
+        "1021",
+        "1020",
+        "1019",
+        "1018",
+        "1017",
+        "1016",
+        "1015",
+        "0158",
+        "0157",
+        "0156",
+        "0159",
+        "0155",
+        "0154",
+        "0153",
+        "0152",
+        "0151",
+        "0150",
+        "1002",
+        "1003",
+        "1004",
+        "1005",
+        "1032",
+        "1006",
+        "1007",
+        "1701",
+        "1702",
+        "1714",
+        "1703",
+        "1704",
+        "1705",
+        "1706",
+        "1707",
+        "1708",
+        "1709",
+        "1729",
+        "1710",
+        "1711",
+        "1712",
+        "1713",
+        "1715",
+        "1716",
+        "1717",
+        "1718",
+        "1719",
+        "1720",
+        "1721",
+        "1722",
+        "1723",
+        "1724",
+        "1725",
+        "1726",
+        "1727",
+        "1728",
+        "1401",
+        "1402",
+        "1403",
+        "1404",
+        "1405",
+        "1407",
+        "1408"
+      ]
+    },
+    {
+      "id": "gwangmyeong",
+      "name": "광명 지선",
+      "style": "stub",
+      "from": "1703",
+      "stations": [
+        "1750"
+      ]
+    },
+    {
+      "id": "seodongtan",
+      "name": "서동탄 지선",
+      "style": "stub",
+      "from": "1716",
+      "stations": [
+        "1749"
+      ]
+    },
+    {
+      "id": "gyeongin",
+      "name": "경인선",
+      "style": "column",
+      "from": "1701",
+      "stations": [
+        "1813",
+        "1801",
+        "1802",
+        "1821",
+        "1803",
+        "1814",
+        "1804",
+        "1822",
+        "1805",
+        "1815",
+        "1806",
+        "1807",
+        "1808",
+        "1816",
+        "1809",
+        "1823",
+        "1810",
+        "1817",
+        "1811",
+        "1812"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "from": "1919",
+      "to": "1918",
+      "run_seconds": {
+        "down": 450,
+        "up": 450
+      },
+      "samples": {
+        "down": 21,
+        "up": 21
+      }
+    },
+    {
+      "from": "1918",
+      "to": "1917",
+      "run_seconds": {
+        "down": 270,
+        "up": 180
+      },
+      "samples": {
+        "down": 21,
+        "up": 21
+      }
+    },
+    {
+      "from": "1917",
+      "to": "1916",
+      "run_seconds": {
+        "down": 360,
+        "up": 270
+      },
+      "samples": {
+        "down": 21,
+        "up": 21
+      }
+    },
+    {
+      "from": "1916",
+      "to": "1915",
+      "run_seconds": {
+        "down": 240,
+        "up": 150
+      },
+      "samples": {
+        "down": 38,
+        "up": 38
+      }
+    },
+    {
+      "from": "1915",
+      "to": "1914",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 60,
+        "up": 61
+      }
+    },
+    {
+      "from": "1914",
+      "to": "1913",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 60,
+        "up": 61
+      }
+    },
+    {
+      "from": "1913",
+      "to": "1912",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 60,
+        "up": 61
+      }
+    },
+    {
+      "from": "1912",
+      "to": "1911",
+      "run_seconds": {
+        "down": 270,
+        "up": 270
+      },
+      "samples": {
+        "down": 60,
+        "up": 61
+      }
+    },
+    {
+      "from": "1911",
+      "to": "1910",
+      "run_seconds": {
+        "down": 180,
+        "up": 180
+      },
+      "samples": {
+        "down": 60,
+        "up": 61
+      }
+    },
+    {
+      "from": "1910",
+      "to": "1909",
+      "run_seconds": {
+        "down": 270,
+        "up": 270
+      },
+      "samples": {
+        "down": 60,
+        "up": 61
+      }
+    },
+    {
+      "from": "1909",
+      "to": "1908",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 96,
+        "up": 96
+      }
+    },
+    {
+      "from": "1908",
+      "to": "1907",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 96,
+        "up": 96
+      }
+    },
+    {
+      "from": "1907",
+      "to": "1906",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 96,
+        "up": 96
+      }
+    },
+    {
+      "from": "1906",
+      "to": "1905",
+      "run_seconds": {
+        "down": 150,
+        "up": 150
+      },
+      "samples": {
+        "down": 122,
+        "up": 122
+      }
+    },
+    {
+      "from": "1905",
+      "to": "1904",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 122,
+        "up": 122
+      }
+    },
+    {
+      "from": "1904",
+      "to": "1903",
+      "run_seconds": {
+        "down": 150,
+        "up": 150
+      },
+      "samples": {
+        "down": 122,
+        "up": 122
+      }
+    },
+    {
+      "from": "1903",
+      "to": "1902",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 122,
+        "up": 122
+      }
+    },
+    {
+      "from": "1902",
+      "to": "1901",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 122,
+        "up": 122
+      }
+    },
+    {
+      "from": "1901",
+      "to": "1022",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 122,
+        "up": 122
+      }
+    },
+    {
+      "from": "1022",
+      "to": "1021",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 123,
+        "up": 122
+      }
+    },
+    {
+      "from": "1021",
+      "to": "1020",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 123,
+        "up": 122
+      }
+    },
+    {
+      "from": "1020",
+      "to": "1019",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 123,
+        "up": 122
+      }
+    },
+    {
+      "from": "1019",
+      "to": "1018",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 180,
+        "up": 182
+      }
+    },
+    {
+      "from": "1018",
+      "to": "1017",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 180,
+        "up": 182
+      }
+    },
+    {
+      "from": "1017",
+      "to": "1016",
+      "run_seconds": {
+        "down": 60,
+        "up": 60
+      },
+      "samples": {
+        "down": 180,
+        "up": 182
+      }
+    },
+    {
+      "from": "1016",
+      "to": "1015",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 180,
+        "up": 182
+      }
+    },
+    {
+      "from": "1015",
+      "to": "0158",
+      "run_seconds": {
+        "down": 150,
+        "up": 150
+      },
+      "samples": {
+        "down": 180,
+        "up": 182
+      }
+    },
+    {
+      "from": "0158",
+      "to": "0157",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 201,
+        "up": 207
+      }
+    },
+    {
+      "from": "0157",
+      "to": "0156",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 201,
+        "up": 207
+      }
+    },
+    {
+      "from": "0156",
+      "to": "0159",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 201,
+        "up": 207
+      }
+    },
+    {
+      "from": "0159",
+      "to": "0155",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 209,
+        "up": 219
+      }
+    },
+    {
+      "from": "0155",
+      "to": "0154",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 209,
+        "up": 219
+      }
+    },
+    {
+      "from": "0154",
+      "to": "0153",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 209,
+        "up": 219
+      }
+    },
+    {
+      "from": "0153",
+      "to": "0152",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 209,
+        "up": 219
+      }
+    },
+    {
+      "from": "0152",
+      "to": "0151",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 209,
+        "up": 219
+      }
+    },
+    {
+      "from": "0151",
+      "to": "0150",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 209,
+        "up": 219
+      }
+    },
+    {
+      "from": "0150",
+      "to": "1002",
+      "run_seconds": {
+        "down": 150,
+        "up": 150
+      },
+      "samples": {
+        "down": 206,
+        "up": 212
+      }
+    },
+    {
+      "from": "1002",
+      "to": "1003",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 206,
+        "up": 212
+      }
+    },
+    {
+      "from": "1003",
+      "to": "1004",
+      "run_seconds": {
+        "down": 180,
+        "up": 180
+      },
+      "samples": {
+        "down": 206,
+        "up": 212
+      }
+    },
+    {
+      "from": "1004",
+      "to": "1005",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 206,
+        "up": 212
+      }
+    },
+    {
+      "from": "1005",
+      "to": "1032",
+      "run_seconds": {
+        "down": 60,
+        "up": 60
+      },
+      "samples": {
+        "down": 206,
+        "up": 212
+      }
+    },
+    {
+      "from": "1032",
+      "to": "1006",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 206,
+        "up": 212
+      }
+    },
+    {
+      "from": "1006",
+      "to": "1007",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 228,
+        "up": 232
+      }
+    },
+    {
+      "from": "1007",
+      "to": "1701",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 228,
+        "up": 232
+      }
+    },
+    {
+      "from": "1701",
+      "to": "1702",
+      "run_seconds": {
+        "down": 240,
+        "up": 240
+      },
+      "samples": {
+        "down": 129,
+        "up": 131
+      }
+    },
+    {
+      "from": "1701",
+      "to": "1813",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 110,
+        "up": 112
+      }
+    },
+    {
+      "from": "1702",
+      "to": "1714",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 129,
+        "up": 131
+      }
+    },
+    {
+      "from": "1813",
+      "to": "1801",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 110,
+        "up": 112
+      }
+    },
+    {
+      "from": "1714",
+      "to": "1703",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 129,
+        "up": 131
+      }
+    },
+    {
+      "from": "1801",
+      "to": "1802",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 110,
+        "up": 112
+      }
+    },
+    {
+      "from": "1703",
+      "to": "1750",
+      "run_seconds": {
+        "down": 300,
+        "up": 300
+      },
+      "samples": {
+        "down": 20,
+        "up": 20
+      }
+    },
+    {
+      "from": "1703",
+      "to": "1704",
+      "run_seconds": {
+        "down": 150,
+        "up": 150
+      },
+      "samples": {
+        "down": 109,
+        "up": 111
+      }
+    },
+    {
+      "from": "1802",
+      "to": "1821",
+      "run_seconds": {
+        "down": 150,
+        "up": 150
+      },
+      "samples": {
+        "down": 110,
+        "up": 112
+      }
+    },
+    {
+      "from": "1704",
+      "to": "1705",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 109,
+        "up": 111
+      }
+    },
+    {
+      "from": "1821",
+      "to": "1803",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 110,
+        "up": 112
+      }
+    },
+    {
+      "from": "1705",
+      "to": "1706",
+      "run_seconds": {
+        "down": 150,
+        "up": 150
+      },
+      "samples": {
+        "down": 109,
+        "up": 111
+      }
+    },
+    {
+      "from": "1803",
+      "to": "1814",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 110,
+        "up": 112
+      }
+    },
+    {
+      "from": "1706",
+      "to": "1707",
+      "run_seconds": {
+        "down": 150,
+        "up": 150
+      },
+      "samples": {
+        "down": 109,
+        "up": 111
+      }
+    },
+    {
+      "from": "1814",
+      "to": "1804",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 110,
+        "up": 112
+      }
+    },
+    {
+      "from": "1707",
+      "to": "1708",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 109,
+        "up": 111
+      }
+    },
+    {
+      "from": "1804",
+      "to": "1822",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 110,
+        "up": 112
+      }
+    },
+    {
+      "from": "1708",
+      "to": "1709",
+      "run_seconds": {
+        "down": 180,
+        "up": 180
+      },
+      "samples": {
+        "down": 109,
+        "up": 111
+      }
+    },
+    {
+      "from": "1822",
+      "to": "1805",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 110,
+        "up": 112
+      }
+    },
+    {
+      "from": "1709",
+      "to": "1729",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 109,
+        "up": 111
+      }
+    },
+    {
+      "from": "1805",
+      "to": "1815",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 110,
+        "up": 112
+      }
+    },
+    {
+      "from": "1729",
+      "to": "1710",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 109,
+        "up": 111
+      }
+    },
+    {
+      "from": "1815",
+      "to": "1806",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 110,
+        "up": 112
+      }
+    },
+    {
+      "from": "1710",
+      "to": "1711",
+      "run_seconds": {
+        "down": 180,
+        "up": 180
+      },
+      "samples": {
+        "down": 109,
+        "up": 111
+      }
+    },
+    {
+      "from": "1806",
+      "to": "1807",
+      "run_seconds": {
+        "down": 150,
+        "up": 150
+      },
+      "samples": {
+        "down": 108,
+        "up": 107
+      }
+    },
+    {
+      "from": "1711",
+      "to": "1712",
+      "run_seconds": {
+        "down": 150,
+        "up": 150
+      },
+      "samples": {
+        "down": 109,
+        "up": 111
+      }
+    },
+    {
+      "from": "1807",
+      "to": "1808",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 108,
+        "up": 107
+      }
+    },
+    {
+      "from": "1712",
+      "to": "1713",
+      "run_seconds": {
+        "down": 150,
+        "up": 150
+      },
+      "samples": {
+        "down": 109,
+        "up": 111
+      }
+    },
+    {
+      "from": "1808",
+      "to": "1816",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 108,
+        "up": 107
+      }
+    },
+    {
+      "from": "1713",
+      "to": "1715",
+      "run_seconds": {
+        "down": 180,
+        "up": 180
+      },
+      "samples": {
+        "down": 109,
+        "up": 111
+      }
+    },
+    {
+      "from": "1816",
+      "to": "1809",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 108,
+        "up": 107
+      }
+    },
+    {
+      "from": "1715",
+      "to": "1716",
+      "run_seconds": {
+        "down": 240,
+        "up": 240
+      },
+      "samples": {
+        "down": 109,
+        "up": 111
+      }
+    },
+    {
+      "from": "1809",
+      "to": "1823",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 108,
+        "up": 107
+      }
+    },
+    {
+      "from": "1716",
+      "to": "1749",
+      "run_seconds": {
+        "down": 330,
+        "up": 330
+      },
+      "samples": {
+        "down": 50,
+        "up": 50
+      }
+    },
+    {
+      "from": "1716",
+      "to": "1717",
+      "run_seconds": {
+        "down": 150,
+        "up": 150
+      },
+      "samples": {
+        "down": 61,
+        "up": 63
+      }
+    },
+    {
+      "from": "1823",
+      "to": "1810",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 108,
+        "up": 107
+      }
+    },
+    {
+      "from": "1717",
+      "to": "1718",
+      "run_seconds": {
+        "down": 150,
+        "up": 150
+      },
+      "samples": {
+        "down": 61,
+        "up": 63
+      }
+    },
+    {
+      "from": "1810",
+      "to": "1817",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 108,
+        "up": 107
+      }
+    },
+    {
+      "from": "1718",
+      "to": "1719",
+      "run_seconds": {
+        "down": 210,
+        "up": 210
+      },
+      "samples": {
+        "down": 61,
+        "up": 63
+      }
+    },
+    {
+      "from": "1817",
+      "to": "1811",
+      "run_seconds": {
+        "down": 90,
+        "up": 90
+      },
+      "samples": {
+        "down": 108,
+        "up": 107
+      }
+    },
+    {
+      "from": "1719",
+      "to": "1720",
+      "run_seconds": {
+        "down": 180,
+        "up": 180
+      },
+      "samples": {
+        "down": 61,
+        "up": 63
+      }
+    },
+    {
+      "from": "1811",
+      "to": "1812",
+      "run_seconds": {
+        "down": 210,
+        "up": 210
+      },
+      "samples": {
+        "down": 108,
+        "up": 107
+      }
+    },
+    {
+      "from": "1720",
+      "to": "1721",
+      "run_seconds": {
+        "down": 180,
+        "up": 180
+      },
+      "samples": {
+        "down": 61,
+        "up": 63
+      }
+    },
+    {
+      "from": "1721",
+      "to": "1722",
+      "run_seconds": {
+        "down": 150,
+        "up": 150
+      },
+      "samples": {
+        "down": 61,
+        "up": 63
+      }
+    },
+    {
+      "from": "1722",
+      "to": "1723",
+      "run_seconds": {
+        "down": 240,
+        "up": 240
+      },
+      "samples": {
+        "down": 61,
+        "up": 63
+      }
+    },
+    {
+      "from": "1723",
+      "to": "1724",
+      "run_seconds": {
+        "down": 240,
+        "up": 240
+      },
+      "samples": {
+        "down": 61,
+        "up": 63
+      }
+    },
+    {
+      "from": "1724",
+      "to": "1725",
+      "run_seconds": {
+        "down": 390,
+        "up": 390
+      },
+      "samples": {
+        "down": 61,
+        "up": 63
+      }
+    },
+    {
+      "from": "1725",
+      "to": "1726",
+      "run_seconds": {
+        "down": 240,
+        "up": 240
+      },
+      "samples": {
+        "down": 61,
+        "up": 63
+      }
+    },
+    {
+      "from": "1726",
+      "to": "1727",
+      "run_seconds": {
+        "down": 270,
+        "up": 270
+      },
+      "samples": {
+        "down": 61,
+        "up": 63
+      }
+    },
+    {
+      "from": "1727",
+      "to": "1728",
+      "run_seconds": {
+        "down": 240,
+        "up": 240
+      },
+      "samples": {
+        "down": 61,
+        "up": 63
+      }
+    },
+    {
+      "from": "1728",
+      "to": "1401",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 33,
+        "up": 34
+      }
+    },
+    {
+      "from": "1401",
+      "to": "1402",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 33,
+        "up": 34
+      }
+    },
+    {
+      "from": "1402",
+      "to": "1403",
+      "run_seconds": {
+        "down": 120,
+        "up": 120
+      },
+      "samples": {
+        "down": 33,
+        "up": 34
+      }
+    },
+    {
+      "from": "1403",
+      "to": "1404",
+      "run_seconds": {
+        "down": 150,
+        "up": 150
+      },
+      "samples": {
+        "down": 33,
+        "up": 34
+      }
+    },
+    {
+      "from": "1404",
+      "to": "1405",
+      "run_seconds": {
+        "down": 180,
+        "up": 180
+      },
+      "samples": {
+        "down": 33,
+        "up": 34
+      }
+    },
+    {
+      "from": "1405",
+      "to": "1407",
+      "run_seconds": {
+        "down": 240,
+        "up": 240
+      },
+      "samples": {
+        "down": 33,
+        "up": 34
+      }
+    },
+    {
+      "from": "1407",
+      "to": "1408",
+      "run_seconds": {
+        "down": 270,
+        "up": 270
+      },
+      "samples": {
+        "down": 33,
+        "up": 34
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "gyeongwon",
+      "name": "경원선",
+      "stations": [
+        "1919",
+        "1918",
+        "1917",
+        "1916",
+        "1915",
+        "1914",
+        "1913",
+        "1912",
+        "1911",
+        "1910",
+        "1909",
+        "1908",
+        "1907",
+        "1906",
+        "1905",
+        "1904",
+        "1903",
+        "1902",
+        "1901",
+        "1022",
+        "1021",
+        "1020",
+        "1019",
+        "1018",
+        "1017",
+        "1016",
+        "1015",
+        "0158",
+        "0157",
+        "0156",
+        "0159",
+        "0155",
+        "0154",
+        "0153",
+        "0152",
+        "0151",
+        "0150"
+      ]
+    },
+    {
+      "id": "gyeongbu",
+      "name": "경부선",
+      "stations": [
+        "1002",
+        "1003",
+        "1004",
+        "1005",
+        "1032",
+        "1006",
+        "1007",
+        "1701",
+        "1702",
+        "1714",
+        "1703",
+        "1704",
+        "1705",
+        "1706",
+        "1707",
+        "1708",
+        "1709",
+        "1729",
+        "1710",
+        "1711",
+        "1712",
+        "1713",
+        "1715",
+        "1716",
+        "1717",
+        "1718",
+        "1719",
+        "1720",
+        "1721",
+        "1722",
+        "1723",
+        "1724",
+        "1725",
+        "1726",
+        "1727",
+        "1728",
+        "1750",
+        "1749"
+      ]
+    },
+    {
+      "id": "gyeongin",
+      "name": "경인선",
+      "stations": [
+        "1813",
+        "1801",
+        "1802",
+        "1821",
+        "1803",
+        "1814",
+        "1804",
+        "1822",
+        "1805",
+        "1815",
+        "1806",
+        "1807",
+        "1808",
+        "1816",
+        "1809",
+        "1823",
+        "1810",
+        "1817",
+        "1811",
+        "1812"
+      ]
+    },
+    {
+      "id": "janghang",
+      "name": "장항선",
+      "stations": [
+        "1401",
+        "1402",
+        "1403",
+        "1404",
+        "1405",
+        "1407",
+        "1408"
+      ]
+    }
+  ]
+}

@@ -35,6 +35,7 @@ src/app/
 ```bash
 uv run python scripts/check_api_data.py                        # 공공 API가 설계서 가정대로 주는지 확인
 caffeinate -i uv run python scripts/record_positions.py --days 3   # 1호선 위치 응답 녹화 (평일 3일)
+uv run python scripts/build_line_json.py                        # shared/lines/line1.json 만들기
 ```
 
 - `record_positions.py`: 기본 06:30~09:30, 17:30~19:45에 20초 간격(하루 약 945회). `data/recordings/<호선>/<날짜>.jsonl.gz`에 원본 그대로 저장. 그 시간에 Mac이 켜져 있어야 하며, `caffeinate -i`는 잠자기를 막습니다(덮개를 닫으면 잠듦).
