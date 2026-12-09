@@ -212,8 +212,11 @@ async def check_timetables(client: httpx.AsyncClient, stations: list[dict], week
 def check_time_format(tt: dict[tuple[str, str], list[dict]]) -> None:
     header("4. 시간 형식")
     rows = [r for v in tt.values() for r in v]
-    print(f"ARRIVETIME=00:00:00 {sum(r['ARRIVETIME'] == '00:00:00' for r in rows)}건 (출발역), "
-          f"LEFTTIME=00:00:00 {sum(r['LEFTTIME'] == '00:00:00' for r in rows)}건 (종착역)")
+    no_arrive = [r for r in rows if r["ARRIVETIME"] == "00:00:00"]
+    origin = sum(r["STATION_CD"] == r["ORIGINSTATION"] for r in no_arrive)
+    print(f"ARRIVETIME=00:00:00 {len(no_arrive)}건: 출발역 {origin}건, 급행이 서지 않고 지나가는 역 {len(no_arrive) - origin}건 "
+          f"(그중 급행 {sum(r['EXPRESS_YN'] == 'D' for r in no_arrive if r['STATION_CD'] != r['ORIGINSTATION'])}건)")
+    print(f"LEFTTIME=00:00:00 {sum(r['LEFTTIME'] == '00:00:00' for r in rows)}건 (종착역)")
     hours = Counter(int(t[:2]) for r in rows for t in (r["ARRIVETIME"], r["LEFTTIME"]) if t != "00:00:00")
     print("시(hour) 분포: " + " ".join(f"{h:02d}:{hours[h]}" for h in sorted(hours)))
     print(f"24시 이상으로 적힌 시간: {sum(v for h, v in hours.items() if h >= 24)}건")
@@ -234,10 +237,13 @@ def check_time_format(tt: dict[tuple[str, str], list[dict]]) -> None:
 def first_last(rows: list[dict]) -> tuple[str, str, dict[str, str]]:
     """운행일 기준 첫차·막차, 그리고 종착역별 막차.
 
-    이 역에서 운행이 끝나는 열차(LEFTTIME 00:00:00)는 탈 수 없으니 뺀다.
+    이 역에서 운행이 끝나는 열차(LEFTTIME 00:00:00)와 서지 않고 지나가는 급행
+    (출발역이 아닌데 ARRIVETIME 00:00:00, 출발 시각만 통과 시각으로 적힘)은 탈 수 없으니 뺀다.
     """
     times = []
     for r in rows:
+        if r["ARRIVETIME"] == "00:00:00" and r["STATION_CD"] != r["ORIGINSTATION"]:
+            continue
         t = to_seconds(r["LEFTTIME"])
         if t is not None:
             times.append((service_seconds(t), r["SUBWAYENAME"]))
