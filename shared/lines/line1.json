@@ -8,7 +8,7 @@
     "realtime_subway_id": "1001"
   },
   "generated": {
-    "on": "2026-12-08",
+    "on": "2026-12-09",
     "timetable_day": "weekday",
     "source": "서울 열린데이터광장 SearchSTNBySubwayLineInfo, SearchSTNTimeTableByIDService",
     "by": "backend/scripts/build_line_json.py"
@@ -23,7 +23,8 @@
   },
   "aliases": {
     "서울": "서울역",
-    "지제": "평택지제"
+    "지제": "평택지제",
+    "쌍용(나사렛대)": "쌍용"
   },
   "stations": [
     {
@@ -54,7 +55,7 @@
       "transfers": [],
       "terminal": false,
       "junction": false,
-      "realtime_id": null
+      "realtime_id": "1001001001"
     },
     {
       "id": "1916",
@@ -104,7 +105,7 @@
       "transfers": [],
       "terminal": false,
       "junction": false,
-      "realtime_id": null
+      "realtime_id": "1001000104"
     },
     {
       "id": "1911",
@@ -176,7 +177,7 @@
       ],
       "terminal": false,
       "junction": false,
-      "realtime_id": null
+      "realtime_id": "1001000111"
     },
     {
       "id": "1904",
@@ -208,7 +209,7 @@
       "transfers": [],
       "terminal": false,
       "junction": false,
-      "realtime_id": null
+      "realtime_id": "1001000114"
     },
     {
       "id": "1901",
@@ -218,7 +219,7 @@
       "transfers": [],
       "terminal": false,
       "junction": false,
-      "realtime_id": null
+      "realtime_id": "1001000115"
     },
     {
       "id": "1022",
@@ -294,7 +295,7 @@
       "transfers": [],
       "terminal": false,
       "junction": false,
-      "realtime_id": null
+      "realtime_id": "1001000122"
     },
     {
       "id": "1015",
@@ -378,7 +379,7 @@
       "transfers": [],
       "terminal": false,
       "junction": false,
-      "realtime_id": null
+      "realtime_id": "1001000129"
     },
     {
       "id": "0153",
@@ -601,7 +602,7 @@
       ],
       "terminal": false,
       "junction": false,
-      "realtime_id": null
+      "realtime_id": "1001080149"
     },
     {
       "id": "1709",
@@ -631,7 +632,7 @@
       "transfers": [],
       "terminal": false,
       "junction": false,
-      "realtime_id": null
+      "realtime_id": "1001080152"
     },
     {
       "id": "1711",
@@ -703,7 +704,7 @@
       "transfers": [],
       "terminal": false,
       "junction": false,
-      "realtime_id": null
+      "realtime_id": "1001080159"
     },
     {
       "id": "1719",
@@ -733,7 +734,7 @@
       "transfers": [],
       "terminal": false,
       "junction": false,
-      "realtime_id": null
+      "realtime_id": "1001080162"
     },
     {
       "id": "1722",
@@ -793,7 +794,7 @@
       "transfers": [],
       "terminal": false,
       "junction": false,
-      "realtime_id": null
+      "realtime_id": "1001080168"
     },
     {
       "id": "1728",
@@ -813,7 +814,7 @@
       "transfers": [],
       "terminal": false,
       "junction": false,
-      "realtime_id": null
+      "realtime_id": "1001080170"
     },
     {
       "id": "1402",
@@ -823,7 +824,7 @@
       "transfers": [],
       "terminal": false,
       "junction": false,
-      "realtime_id": null
+      "realtime_id": "1001080171"
     },
     {
       "id": "1403",
@@ -843,7 +844,7 @@
       "transfers": [],
       "terminal": false,
       "junction": false,
-      "realtime_id": null
+      "realtime_id": "1001080173"
     },
     {
       "id": "1405",
@@ -977,7 +978,7 @@
       "transfers": [],
       "terminal": false,
       "junction": false,
-      "realtime_id": null
+      "realtime_id": "1001000149"
     },
     {
       "id": "1805",
@@ -997,7 +998,7 @@
       "transfers": [],
       "terminal": false,
       "junction": false,
-      "realtime_id": null
+      "realtime_id": "1001000151"
     },
     {
       "id": "1806",
@@ -1019,7 +1020,7 @@
       "transfers": [],
       "terminal": false,
       "junction": false,
-      "realtime_id": null
+      "realtime_id": "1001000153"
     },
     {
       "id": "1808",
@@ -1071,7 +1072,7 @@
       "transfers": [],
       "terminal": false,
       "junction": false,
-      "realtime_id": null
+      "realtime_id": "1001000158"
     },
     {
       "id": "1817",
