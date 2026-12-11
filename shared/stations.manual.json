@@ -1,0 +1,45 @@
+{
+  "_comment": "역 검색용 전체 역 목록(stations.json)을 만들 때 공공 API로 알 수 없는 것만 손으로 적는다. stations.json은 backend/scripts/build_stations.py가 이 파일과 역 목록 API로 만든다.",
+  "_color_note": "1~9호선 색은 화면설계서 '호선 색' 표와 같다. 나머지 노선 색은 널리 쓰이는 값이며, 공개 전에 각 운영 기관의 공식 노선도·표지판과 맞춰 본다.",
+  "lines": {
+    "01호선": { "id": "1", "name": "1호선", "badge": "1", "color": "#0052A4" },
+    "02호선": { "id": "2", "name": "2호선", "badge": "2", "color": "#00A84D" },
+    "03호선": { "id": "3", "name": "3호선", "badge": "3", "color": "#EF7C1C" },
+    "04호선": { "id": "4", "name": "4호선", "badge": "4", "color": "#00A5DE" },
+    "05호선": { "id": "5", "name": "5호선", "badge": "5", "color": "#996CAC" },
+    "06호선": { "id": "6", "name": "6호선", "badge": "6", "color": "#CD7C2F" },
+    "07호선": { "id": "7", "name": "7호선", "badge": "7", "color": "#747F00" },
+    "08호선": { "id": "8", "name": "8호선", "badge": "8", "color": "#E6186C" },
+    "09호선": { "id": "9", "name": "9호선", "badge": "9", "color": "#BDB092" },
+    "경의선": { "id": "gyeongui-jungang", "name": "경의중앙선", "badge": "경의", "color": "#77C4A3" },
+    "공항철도": { "id": "arex", "name": "공항철도", "badge": "공항", "color": "#0090D2" },
+    "경춘선": { "id": "gyeongchun", "name": "경춘선", "badge": "경춘", "color": "#0C8E72" },
+    "수인분당선": { "id": "suin-bundang", "name": "수인분당선", "badge": "수인", "color": "#FABE00" },
+    "신분당선": { "id": "shinbundang", "name": "신분당선", "badge": "신분", "color": "#D4003B" },
+    "경강선": { "id": "gyeonggang", "name": "경강선", "badge": "경강", "color": "#003DA5" },
+    "서해선": { "id": "seohae", "name": "서해선", "badge": "서해", "color": "#81A914" },
+    "GTX-A": { "id": "gtx-a", "name": "GTX-A", "badge": "A", "color": "#9A6292" },
+    "우이신설경전철": { "id": "ui-sinseol", "name": "우이신설선", "badge": "우이", "color": "#B0CE18" },
+    "신림선": { "id": "sillim", "name": "신림선", "badge": "신림", "color": "#6789CA" },
+    "김포도시철도": { "id": "gimpo-gold", "name": "김포골드라인", "badge": "김포", "color": "#A17800" },
+    "의정부경전철": { "id": "uijeongbu", "name": "의정부경전철", "badge": "의정", "color": "#FDA600" },
+    "용인경전철": { "id": "everline", "name": "용인에버라인", "badge": "용인", "color": "#509F22" },
+    "인천선": { "id": "incheon-1", "name": "인천1호선", "badge": "인1", "color": "#7CA8D5" },
+    "인천2호선": { "id": "incheon-2", "name": "인천2호선", "badge": "인2", "color": "#ED8B00" }
+  },
+  "names": {
+    "_comment": "역 목록 이름 → 화면에 보여 줄 이름 (점을 가운뎃점으로)",
+    "시청.용인대": "시청·용인대",
+    "전대.에버랜드": "전대·에버랜드"
+  },
+  "merge": {
+    "_comment": "호선마다 이름이 달라도 같은 역. 키는 화면에 보여 줄 이름, 값은 역 목록 이름들. 어느 이름으로 쳐도 찾는다. GTX-A는 서울역을 '서울'로 적는다.",
+    "총신대입구(이수)": ["총신대입구", "이수"],
+    "서울역": ["서울역", "서울"]
+  },
+  "split": {
+    "_comment": "이름만 같고 서로 떨어진 다른 역. 호선 묶음마다 따로 한 줄로 보인다.",
+    "신촌": [["02호선"], ["경의선"]],
+    "양평": [["05호선"], ["경의선"]]
+  }
+}
