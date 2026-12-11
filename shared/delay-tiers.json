@@ -7,5 +7,14 @@
     { "id": "delay", "label": "지연", "minMinutes": 5, "maxMinutes": 9 },
     { "id": "severe", "label": "심각", "minMinutes": 10, "maxMinutes": null, "ring": true }
   ],
-  "unknown": { "id": "unknown", "label": "정보 없음", "reason": "시간표 매칭 실패" }
+  "unknown": { "id": "unknown", "label": "정보 없음", "reason": "시간표 매칭 실패" },
+  "lineStatus": {
+    "description": "호선 상황 문장과 바탕색. 지연을 아는 운행 열차 가운데 lateMinutes분 이상 늦은 열차의 비율로 정한다. 가장 늦은 열차 한 대로 정하면 1호선은 출퇴근 시간에 거의 항상 가장 나쁜 단계가 되어 이렇게 바꿨다(2026-12-08~10 녹화 분석). 둘째 줄의 '가장 늦은 열차'는 이 규칙과 따로 보여준다.",
+    "lateMinutes": 10,
+    "levels": [
+      { "id": "ok", "minShare": 0, "sentence": "{line}은 지금 제시간에 다니고 있어요" },
+      { "id": "slow", "minShare": 0.05, "sentence": "{line}은 지금 조금 늦어요" },
+      { "id": "bad", "minShare": 0.2, "sentence": "{line}이 지금 많이 늦어요" }
+    ]
+  }
 }

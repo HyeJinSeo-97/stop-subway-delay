@@ -36,10 +36,12 @@ src/app/
 uv run python scripts/check_api_data.py                        # 공공 API가 설계서 가정대로 주는지 확인
 caffeinate -i uv run python scripts/record_positions.py --days 3   # 1호선 위치 응답 녹화 (평일 3일)
 uv run python scripts/build_line_json.py                        # shared/lines/line1.json 만들기
+uv run python scripts/analyze_recordings.py                    # 녹화를 시간표와 맞춰 분석 (실시간 키 안 씀)
 ```
 
-- `record_positions.py`: 기본 06:30~09:30, 17:30~19:45에 20초 간격(하루 약 945회). `data/recordings/<호선>/<날짜>.jsonl.gz`에 원본 그대로 저장. 그 시간에 Mac이 켜져 있어야 하며, `caffeinate -i`는 잠자기를 막습니다(덮개를 닫으면 잠듦).
-- 두 스크립트 모두 실시간 키를 씁니다. 하루 1,000회 한도를 나눠 씁니다.
+- `record_positions.py`: 기본 06:30~09:30, 17:30~19:45에 20초 간격(하루 약 945회). `data/recordings/<호선>/<날짜>.jsonl.gz`에 원본 그대로 저장. 그 시간에 Mac이 켜져 있어야 하며, `caffeinate -i`는 잠자기를 막습니다(덮개를 닫으면 잠듦). `--days`는 오늘 남은 녹화 시간대가 있으면 오늘부터 셉니다.
+- `analyze_recordings.py`: 신선도, 갱신 간격, 역 이동, 시간표 맞춤 비율과 지연, 상황 문장 단계(`shared/delay-tiers.json`의 `lineStatus`). `--status`는 상황 문장만, `--train 0422 2026-12-10`은 한 열차의 역별 지연.
+- `check_api_data.py`와 `record_positions.py`는 실시간 키를 씁니다. 하루 1,000회 한도를 나눠 씁니다.
 
 - `scripts/` 시간표·노선 데이터 받기와 변환
 - `tools/replay/` 녹화한 API 응답 재생기

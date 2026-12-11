@@ -3,6 +3,7 @@
 화면(`frontend`)과 서버(`backend`)가 같이 읽는 파일입니다. 손으로 고치지 말고 원본을 바꾼 뒤 다시 생성합니다.
 
 - `delay-tiers.json`: 지연 단계 기준(분). 단계별 색은 frontend 테마에 둡니다.
+  - `lineStatus`: 호선 상황 문장 단계. `lateMinutes`분 이상 늦은 열차 비율이 `minShare`를 넘는 가장 높은 단계를 씁니다.
 - `lines/lineN.json`: 호선별 노선 JSON. **생성 파일이라 손으로 고치지 않습니다.**
   `cd backend && uv run python scripts/build_line_json.py --line N` 으로 다시 만듭니다.
 - `lines/lineN.manual.json`: 공공 API로 알 수 없어 손으로 적는 것. 고칠 때는 이 파일을 고친 뒤 다시 생성합니다.
